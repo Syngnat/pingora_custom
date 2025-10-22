@@ -1,0 +1,18 @@
+[package]
+name = "load_balancer"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+async-trait = "0.1"
+# Use the same version of clap as pingora-core
+clap = { version = "3.2.25", features = ["derive"] }
+env_logger = "0.10"
+log = "0.4"
+prometheus = { version = "0.13", features = ["process"] }
+
+pingora-core = { path = "../pingora-core" }
+pingora-proxy = { path = "../pingora-proxy" }
+pingora-http = { path = "../pingora-http" }
