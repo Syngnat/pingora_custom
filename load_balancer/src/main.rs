@@ -85,7 +85,7 @@ impl ProxyHttp for LB {
 
     /**
      * @fn new_ctx
-     * @brief 创建一个新的请求上下文。
+     * @brief 创建一个新地请求上下文。
      *
      * 这个回调函数在每个新请求开始时被调用。
      * @return Self::CTX - 返回一个新创建的上下文实例。
